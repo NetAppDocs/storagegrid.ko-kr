@@ -37,3 +37,6 @@ StorageGRID는 자격 증명에 올바른 권한이 있는지 확인하지 않�
 
 
 
+
+
+NOTE: 웹훅 엔드포인트를 저장하면 StorageGRID는 해당 엔드포인트에 접근 가능한지 확인하기 위해 다음과 같은 테스트 메시지를 보냅니다: `{"testMessage":"StorageGRID Test Message"}`. 이 테스트 메시지는 무시하셔도 됩니다.

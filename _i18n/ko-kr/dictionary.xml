@@ -943,7 +943,6 @@
   <block id="7cd7a1d78d9d5644bfd2cde135de4190" category="paragraph">필요에 따라 소프트웨어 업데이트 확인을 비활성화할 수도 있습니다. 예를 들어 시스템에 WAN 액세스가 없는 경우 다운로드 오류를 방지하려면 검사를 비활성화해야 합니다.</block>
   <block id="872af72841e06a4c81fd8db1cedad970" category="list-text">소프트웨어 업데이트 확인 * 확인란의 선택을 취소합니다.</block>
   <block id="c8a5df7ca9a1323633d53cbdd141a6a9" category="section-title">AutoSupport 대상을 추가합니다</block>
-  <block id="38ffa9cd8d23557eb1b5ae63a12bde63" category="paragraph">AutoSupport를 활성화하면 상태 패키지와 상태 패키지가 기술 지원으로 전송됩니다. 모든 AutoSupport 패키지에 대해 하나의 추가 대상을 지정할 수 있습니다.</block>
   <block id="66675066c97286adca2b43bb199956a5" category="inline-xref">AutoSupport 패키지의 프로토콜을 지정합니다</block>
   <block id="10a09231eaed6c17c069c0e201daa44d" category="paragraph">AutoSupport 패키지 전송에 사용되는 프로토콜을 확인하거나 변경하려면 에 있는 지침을 참조하십시오<block ref="94f51e1287d131055c6c2ad86ec09646" category="inline-xref-macro-rx"></block>.</block>
   <block id="5d74cbbe659ad74894c313fb5b1505a2" category="admonition">SMTP 프로토콜을 사용하여 AutoSupport 패키지를 추가 대상으로 보낼 수 없습니다.</block>
@@ -17316,7 +17315,6 @@
   <block id="b5b5e9c79aa3fcbe36899ca67e3a3535" category="paragraph">연결 테스트 * 를 선택하면 StorageGRID가 플랫폼 서비스 끝점이 있는지, 그리고 현재 자격 증명으로 연결할 수 있는지 검증합니다. 엔드포인트에 대한 연결은 각 사이트의 한 노드에서 검증됩니다.</block>
   <block id="24a432ad8d7e085a84332f726a615631" category="section-title">끝점 오류를 해결합니다</block>
   <block id="fd2c9b9eb5bb9805f59b451727fbe821" category="paragraph">끝점 세부 정보 페이지의 * 마지막 오류 * 메시지를 사용하여 오류의 원인을 확인할 수 있습니다. 일부 오류에서는 문제를 해결하기 위해 끝점을 편집해야 할 수 있습니다. 예를 들어, 올바른 액세스 권한이 없거나 액세스 키가 만료되어 StorageGRID가 대상 S3 버킷을 액세스할 수 없는 경우 클라우드미러링 오류가 발생할 수 있습니다. 메시지는 "끝점 자격 증명 또는 대상 액세스를 업데이트해야 합니다."이고 세부 정보는 "AccessDenied" 또는 "InvalidAccessKeyId"입니다.</block>
-  <block id="a7726c1313e56c1dfaede151b96dc7ba" category="paragraph">오류를 해결하기 위해 끝점을 편집해야 하는 경우 * 테스트 및 변경 내용 저장 * 을 선택하면 StorageGRID가 업데이트된 끝점을 검증하고 현재 자격 증명으로 연결할 수 있는지 확인합니다. 엔드포인트에 대한 연결은 각 사이트의 한 노드에서 검증됩니다.</block>
   <block id="f0cf5556706f0b04333f10689f2a03b0" category="list-text">끝점 세부 정보 페이지에서 * 구성 * 을 선택합니다.</block>
   <block id="79abb6951aa7797f43f9decc47a369cb" category="list-text">필요에 따라 끝점 설정을 편집합니다.</block>
   <block id="b2d014899b71e474abc60f742e307824" category="section-title">권한이 부족한 끝점 자격 증명</block>
@@ -23965,4 +23963,6 @@
   <block id="63981efce677212da0fd4eb0b567b15d" category="sidebar">예제 9: 버전 관리를 일시 중단한 후 현재 버전이 아닌 버전 및 삭제 마커 삭제</block>
   <block id="94e45950fc7164e33eb987ad6f8c2f3d" category="list-text"><block ref="94e45950fc7164e33eb987ad6f8c2f3d" category="inline-link-macro-rx"></block></block>
   <block id="731a2e9615c46dc92a43d17a4ed3ebcd" category="paragraph">AutoSupport를 활성화하면 상태 및 상태 패키지가 기술 지원으로 전송됩니다. 모든 AutoSupport 패키지에 대해 추가 대상을 하나 지정할 수 있습니다.</block>
+  <block id="31112105d0d63eb6fd30a9c1eb9f0e75" category="list-text">웹훅 엔드포인트를 저장하면 StorageGRID는 해당 엔드포인트에 접근 가능한지 확인하기 위해 다음과 같은 테스트 메시지를 보냅니다:<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>. 이 테스트 메시지는 무시하셔도 됩니다.</block>
+  <block id="28c2a3ac40f2dc02c87ff64610035872" category="paragraph">오류를 해결하기 위해 엔드포인트를 수정해야 하는 경우, *변경 사항 테스트 및 저장*을 선택하면 StorageGRID가 업데이트된 엔드포인트를 검증하고 현재 자격 증명으로 연결할 수 있는지 확인합니다. 엔드포인트 연결은 각 사이트의 한 노드에서 검증됩니다. 또한 웹훅 엔드포인트를 저장한 후 StorageGRID는 엔드포인트에 연결할 수 있는지 확인하기 위해 다음 테스트 메시지를 전송합니다:<block ref="a63c094244fefdb027de8ec08960f281" prefix=" " category="inline-code"></block>. 이 테스트 메시지는 무시해도 됩니다.</block>
 </blocks>
